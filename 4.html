@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>ฟังก์ชันเอกซ์โพเนนเชียล f(x) = 2^x</title>
+</head>
+<body>
+  <script>
+    function expFunc(x) {
+      return Math.pow(2, x);
+    }
+
+
+    let x = [-2, -1, 0, 1, 2, 3, 4];
+    let fx = [];
+
+    for (let i = 0; i < x.length; i++) {
+      fx[i] = expFunc(x[i]);
+      console.log("f(" + x[i] + ") = " + fx[i]);
+    }
+  </script>
+</body>
+</html>

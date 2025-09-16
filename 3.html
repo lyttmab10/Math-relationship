@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>ฟังก์ชันขั้นบันได f(x)</title>
+</head>
+<body>
+  <script>
+    // ฟังก์ชันขั้นบันไดแบบง่าย
+    function getStepValue(x) {
+      if (x >= 20)
+        return 10;
+      else if (x >= 10)
+        return 7;
+      else if (x >= 5)
+        return 4;
+      else
+        return 2;
+    }
+
+    // ค่าตัวอย่าง
+    let x = [2, 7, 15, 25];
+    let fx = [];
+
+    for (let i = 0; i < x.length; i++) {
+      fx[i] = getStepValue(x[i]);
+      console.log("f(" + x[i] + ") = " + fx[i]);
+    }
+  </script>
+</body>
+</html>

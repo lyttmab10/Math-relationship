@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>ฟังก์ชันลอการิทึมฐาน 2</title>
+</head>
+<body>
+  <script>
+    // ฟังก์ชันหาลอการิทึมฐาน b ของ n
+    function getBaseLog(b, n) {
+      return Math.log(n) / Math.log(b);
+    }
+
+    // ตัวอย่าง log₂(x)
+    let values = [1, 2, 4, 8, 16, 32];
+    let fx = [];
+
+    for (let i = 0; i < values.length; i++) {
+      fx[i] = getBaseLog(2, values[i]); 
+      console.log("log₂(" + values[i] + ") = " + fx[i]);
+    }
+  </script>
+</body>
+</html>

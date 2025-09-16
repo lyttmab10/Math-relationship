@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>ฟังก์ชันค่าสัมบูรณ์ f(x) = |2x + 3|</title>
+</head>
+<body>
+  <script>
+    // ฟังก์ชันค่าสัมบูรณ์ f(x) = |2x + 3|
+    let x = [-3, -2, -1, 0, 1, 2, 3];
+    let fx = [];
+
+    for(let i = 0; i < x.length; i++){
+      fx[i] = Math.abs((2 * x[i]) + 3); // |2x + 3|
+      console.log("f(" + x[i] + ") = " + fx[i]);
+    }
+  </script>
+</body>
+</html>

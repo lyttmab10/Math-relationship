@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>ฟังก์ชันตรีโกณมิติ (cosine)</title>
+</head>
+<body>
+  <script>
+    // ฟังก์ชันหาค่า x บนวงกลมด้วย cosine
+    function getCircleX(radians, radius) {
+      return Math.cos(radians) * radius;
+    } 
+
+    // ตัวอย่างใหม่
+    console.log(getCircleX(0, 5));
+    // expected output: 5
+
+    console.log(getCircleX(Math.PI / 3, 5));
+    // expected output: 2.5
+
+    console.log(getCircleX(Math.PI / 2, 5));
+    // expected output: 0
+  </script>
+</body>
+</html>

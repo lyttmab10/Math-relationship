@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>ฟังก์ชันเวียนเกิด (Fibonacci)</title>
+</head>
+<body>
+  <script>
+    // ฟังก์ชันเวียนเกิดหาค่า Fibonacci
+    function fibonacci(n) {
+      if (n < 0) return;
+      if (n === 0) return 0;
+      if (n === 1) return 1;
+      return fibonacci(n - 1) + fibonacci(n - 2);
+    }
+
+    // ตัวอย่างการใช้งาน
+    console.log("F(0) = " + fibonacci(0)); // 0
+    console.log("F(1) = " + fibonacci(1)); // 1
+    console.log("F(5) = " + fibonacci(5)); // 5
+    console.log("F(7) = " + fibonacci(7)); // 13
+  </script>
+</body>
+</html>
